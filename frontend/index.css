@@ -31,3 +31,19 @@ h1{
     cursor:pointer;
     color:white;
 }
+
+#navbar{
+    border-style:solid;
+    padding:10px;
+    text-align:center;
+    background-color:rgb(152, 106, 22);
+    margin-bottom:30px;
+}
+#navbar a{
+    text-decoration:none;
+    padding:10px;
+    color:black;
+}
+body{
+    margin:0px;
+}
